@@ -1,0 +1,14 @@
+.venv/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+*.db
+*.sqlite3*
+uploads/
+staticfiles/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.env*
+!.env.example
